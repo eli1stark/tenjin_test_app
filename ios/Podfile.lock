@@ -1,0 +1,48 @@
+PODS:
+  - applovin_max (4.5.2):
+    - AppLovinSDK (= 13.4.0)
+    - Flutter
+  - AppLovinMediationFacebookAdapter (6.20.1.0):
+    - AppLovinSDK (>= 13.0.0)
+    - FBAudienceNetwork (= 6.20.1)
+  - AppLovinSDK (13.4.0)
+  - FBAudienceNetwork (6.20.1)
+  - Flutter (1.0.0)
+  - tenjin_plugin (1.2.8):
+    - Flutter
+    - TenjinSDK (= 1.14.9)
+  - TenjinSDK (1.14.9)
+
+DEPENDENCIES:
+  - applovin_max (from `.symlinks/plugins/applovin_max/ios`)
+  - AppLovinMediationFacebookAdapter
+  - Flutter (from `Flutter`)
+  - tenjin_plugin (from `.symlinks/plugins/tenjin_plugin/ios`)
+
+SPEC REPOS:
+  trunk:
+    - AppLovinMediationFacebookAdapter
+    - AppLovinSDK
+    - FBAudienceNetwork
+    - TenjinSDK
+
+EXTERNAL SOURCES:
+  applovin_max:
+    :path: ".symlinks/plugins/applovin_max/ios"
+  Flutter:
+    :path: Flutter
+  tenjin_plugin:
+    :path: ".symlinks/plugins/tenjin_plugin/ios"
+
+SPEC CHECKSUMS:
+  applovin_max: 83a9a6aa424f8ce69b52b3440fe5a6399879f3d9
+  AppLovinMediationFacebookAdapter: 7c9837eb64a43823812dc23609eac01973ff8b74
+  AppLovinSDK: 33fcc783889e2d522ae26886b31e5551246a5b2f
+  FBAudienceNetwork: 08e86d63a05b3a5a59414af12e4af8d756943c80
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  tenjin_plugin: c225ac2a4fa3faa6b0e26effc93de08dcb1500f1
+  TenjinSDK: 8b2c00c319d256853b929e275d556c027f613a71
+
+PODFILE CHECKSUM: faca852a5c5a6dc28070ae7680f84d153320ead3
+
+COCOAPODS: 1.16.2
